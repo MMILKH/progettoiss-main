@@ -1,0 +1,27 @@
+{
+  "actual": "AOIojKa",
+  "success": true,
+  "expected": "AOIojKa",
+  "description": "Verifica la gestione dei flag nel salvataggio",
+  "testName": "CanSetAndRetrieveFlagsTest"
+}
+{
+  "actual": "Sklh",
+  "success": true,
+  "expected": "Sklh",
+  "description": "Verifica la gestione degli item nel salvataggio",
+  "testName": "CanSaveAndRetrieveItemsTest"
+}
+{
+  "actual": {
+    "id": "Test Item",
+    "nome": "Nome Test"
+  },
+  "success": true,
+  "expected": {
+    "id": "Test Item",
+    "nome": "Nome Test"
+  },
+  "description": "Verifica l\u0027aggiunta di un item all\u0027inventario",
+  "testName": "CanAddItemToInventoryTest"
+}

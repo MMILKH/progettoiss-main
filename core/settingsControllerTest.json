@@ -1,0 +1,2 @@
+{"testName":"fullscreenButton","date":"2025-01-27T14:04:21.874376200","description":"Verifica che il pulsante fullscreen imposti correttamente la modalità a schermo intero.","expected":"true","actual":"true","success":true}
+{"testName":"fullscreenButton","date":"2025-01-27T14:04:21.928424","description":"Verifica che il pulsante fullscreen imposti correttamente la modalità a schermo intero.","expected":"false","actual":"false","success":true}
